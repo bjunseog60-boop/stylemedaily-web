@@ -1344,6 +1344,23 @@ export const guides: StyleGuide[] = [
       { name: 'Quilted Leather Bomber Jacket', brand: 'Amazon', price: '$180', url: 'https://amzn.to/4tH7kT9', tag: 'Edgy Statement', image: 'https://placehold.co/600x400?text=Image' },
     ],
   },
+  {
+    slug: 'chic-linen-fashion-summer-style-guide-2026',
+    title: 'Your Ultimate Linen Fashion Guide for Staying Cool and Looking Chic All Summer Long',
+    category: 'seasonal',
+    description: 'Master summer style with our linen fashion guide. Learn how to wear linen without looking wrinkly and stay cool all season.',
+    readTime: '10 min',
+    date: '2026-02-21',
+    tag: 'Seasonal',
+    emoji: '☀️',
+    image: 'https://placehold.co/600x400?text=Image',
+    affiliateProducts: [
+      { name: 'Relaxed Fit Linen Button Down', brand: 'Amazon', price: '$68', url: 'https://amzn.to/3ZCaw4S', tag: 'Best Overall', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'High Waisted Wide Leg Linen Pants', brand: 'Amazon', price: '$88', url: 'https://amzn.to/3OhrhzW', tag: 'Most Popular', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Linen Blend Midi Shirt Dress', brand: 'Amazon', price: '$115', url: 'https://amzn.to/4rfVnSQ', tag: 'Trending', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Casual Linen Shorts with Drawstring', brand: 'Amazon', price: '$52', url: 'https://amzn.to/40drBCf', tag: 'Budget Pick', image: 'https://placehold.co/600x400?text=Image' },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string) {
