@@ -1361,6 +1361,23 @@ export const guides: StyleGuide[] = [
       { name: 'Casual Linen Shorts with Drawstring', brand: 'Amazon', price: '$52', url: 'https://amzn.to/40drBCf', tag: 'Budget Pick', image: 'https://placehold.co/600x400?text=Image' },
     ],
   },
+  {
+    slug: 'boho-chic-style-guide-how-to-wear-bohemian-fashion-2026',
+    title: 'Your Ultimate Boho Chic Style Guide: How to Wear Bohemian Fashion in 2026',
+    category: 'casual',
+    description: 'Learn how to wear the boho chic trend in 2026 with easy styling tips for maxi dresses, fringe, and effortless earthy layers. Look amazing every day.',
+    readTime: '10 min',
+    date: '2026-02-21',
+    tag: 'Guide',
+    emoji: '🌻',
+    image: 'https://placehold.co/600x400?text=Image',
+    affiliateProducts: [
+      { name: 'Flowy Tiered Maxi Dress', brand: 'Amazon', price: '$68', url: 'https://amzn.to/3ZCaw4S', tag: 'Best Overall', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Fringe Suede Crossbody Bag', brand: 'Amazon', price: '$45', url: 'https://amzn.to/3Mro3JB', tag: 'Trending', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Embroidered Peasant Blouse', brand: 'Amazon', price: '$52', url: 'https://amzn.to/3OhrhzW', tag: 'Must-Have', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Stacked Turquoise Ring Set', brand: 'Amazon', price: '$28', url: 'https://amzn.to/4anggFT', tag: 'Best Budget', image: 'https://placehold.co/600x400?text=Image' },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string) {
