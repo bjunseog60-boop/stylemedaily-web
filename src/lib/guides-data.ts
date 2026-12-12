@@ -1378,6 +1378,23 @@ export const guides: StyleGuide[] = [
       { name: 'Stacked Turquoise Ring Set', brand: 'Amazon', price: '$28', url: 'https://amzn.to/4anggFT', tag: 'Best Budget', image: 'https://placehold.co/600x400?text=Image' },
     ],
   },
+  {
+    slug: 'boho-chic-style-guide-how-to-wear-the-trend-2026',
+    title: 'Your Ultimate Boho Chic Style Guide: How to Wear the Trend in 2026',
+    category: 'casual',
+    description: 'Learn how to wear the 2026 boho chic trend with flowy dresses, fringe, and layers. Practical, real-world style advice from your best fashion friend.',
+    readTime: '10 min',
+    date: '2026-02-21',
+    tag: 'Trending',
+    emoji: '✨',
+    image: 'https://placehold.co/600x400?text=Image',
+    affiliateProducts: [
+      { name: 'Flowy Tiered Maxi Dress', brand: 'Amazon', price: '$68', url: 'https://amzn.to/3ZCaw4S', tag: 'Best Overall', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Fringe Suede Crossbody Bag', brand: 'Amazon', price: '$45', url: 'https://amzn.to/3Mro3JB', tag: 'Trending', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Layered Coin Necklace Set', brand: 'Amazon', price: '$22', url: 'https://amzn.to/3OhrhzW', tag: 'Budget Pick', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Embroidered Kimono Cardigan', brand: 'Amazon', price: '$55', url: 'https://amzn.to/4anggFT', tag: 'Most Versatile', image: 'https://placehold.co/600x400?text=Image' },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string) {
