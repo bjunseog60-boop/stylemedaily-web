@@ -1395,6 +1395,23 @@ export const guides: StyleGuide[] = [
       { name: 'Embroidered Kimono Cardigan', brand: 'Amazon', price: '$55', url: 'https://amzn.to/4anggFT', tag: 'Most Versatile', image: 'https://placehold.co/600x400?text=Image' },
     ],
   },
+  {
+    slug: 'how-to-style-the-ultimate-slip-dress-2026',
+    title: 'How to Style the Ultimate Slip Dress for Every Single Vibe in 2026',
+    category: 'casual',
+    description: 'Learn how to style your favorite slip dress from day to night. Get easy, real-world fashion tips for every body type and budget.',
+    readTime: '10 min',
+    date: '2026-02-21',
+    tag: 'Guide',
+    emoji: '👗',
+    image: 'https://placehold.co/600x400?text=Image',
+    affiliateProducts: [
+      { name: 'Classic Satin Midi Slip Dress', brand: 'Amazon', price: '$58', url: 'https://amzn.to/4rVjOFg', tag: 'Best Overall', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Chunky Knit Cardigan', brand: 'Amazon', price: '$72', url: 'https://amzn.to/3ZCaw4S', tag: 'Most Versatile', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Minimalist Strappy Heeled Sandal', brand: 'Amazon', price: '$89', url: 'https://amzn.to/3Mro3JB', tag: 'Date Night Pick', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Oversized Leather Biker Jacket', brand: 'Amazon', price: '$120', url: 'https://amzn.to/3OhrhzW', tag: 'Edgy Favorite', image: 'https://placehold.co/600x400?text=Image' },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string) {
