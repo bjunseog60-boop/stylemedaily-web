@@ -1412,6 +1412,23 @@ export const guides: StyleGuide[] = [
       { name: 'Oversized Leather Biker Jacket', brand: 'Amazon', price: '$120', url: 'https://amzn.to/3OhrhzW', tag: 'Edgy Favorite', image: 'https://placehold.co/600x400?text=Image' },
     ],
   },
+  {
+    slug: 'chic-boho-style-guide-how-to-wear-bohemian-fashion-2026',
+    title: 'The Ultimate Boho Style Guide: How to Wear Bohemian Fashion in 2026',
+    category: 'casual',
+    description: 'Want to rock boho style without looking like you are heading to a music festival? Here is your friendly guide to effortless bohemian fashion.',
+    readTime: '10 min',
+    date: '2026-02-21',
+    tag: 'Guide',
+    emoji: '🌿',
+    image: 'https://placehold.co/600x400?text=Image',
+    affiliateProducts: [
+      { name: 'Flowy Tiered Maxi Dress', brand: 'Amazon', price: '$68', url: 'https://amzn.to/3ZCaw4S', tag: 'Best Overall', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Crocheted Fringe Vest', brand: 'Amazon', price: '$45', url: 'https://amzn.to/3Mro3JB', tag: 'Trending', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Suede Ankle Boots', brand: 'Amazon', price: '$120', url: 'https://amzn.to/3OhrhzW', tag: 'Must Have', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Stacked Coin Necklace Set', brand: 'Amazon', price: '$28', url: 'https://amzn.to/4anggFT', tag: 'Budget Pick', image: 'https://placehold.co/600x400?text=Image' },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string) {
