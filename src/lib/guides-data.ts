@@ -1429,6 +1429,23 @@ export const guides: StyleGuide[] = [
       { name: 'Stacked Coin Necklace Set', brand: 'Amazon', price: '$28', url: 'https://amzn.to/4anggFT', tag: 'Budget Pick', image: 'https://placehold.co/600x400?text=Image' },
     ],
   },
+  {
+    slug: 'how-to-style-denim-on-denim-canadian-tuxedo-guide-2026',
+    title: 'How to Style Denim on Denim Like a Pro in 2026',
+    category: 'casual',
+    description: 'Master the denim on denim trend for 2026! Learn how to mix washes, pair textures, and wear the Canadian tuxedo without looking like you are wearing a costume.',
+    readTime: '10 min',
+    date: '2026-02-21',
+    tag: 'Trending',
+    emoji: '👖',
+    image: 'https://placehold.co/600x400?text=Image',
+    affiliateProducts: [
+      { name: 'Classic Oversized Denim Jacket', brand: 'Amazon', price: '$78', url: 'https://amzn.to/3ZCaw4S', tag: 'Best Overall', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'High-Rise Wide Leg Jeans', brand: 'Amazon', price: '$98', url: 'https://amzn.to/3Mro3JB', tag: 'Most Popular', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Lightwash Denim Button-Down Shirt', brand: 'Amazon', price: '$64', url: 'https://amzn.to/3OhrhzW', tag: 'Best Basic', image: 'https://placehold.co/600x400?text=Image' },
+      { name: 'Structured Denim Corset Top', brand: 'Amazon', price: '$55', url: 'https://amzn.to/4anggFT', tag: 'Trend Alert', image: 'https://placehold.co/600x400?text=Image' },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string) {
